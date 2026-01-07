@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>我的餐飲美食世界</title>
+<style>
+body{
+    font-family: Arial;
+    background-color:#fff8f0;
+}
+.container{
+    width:80%;
+    margin:auto;
+}
+.block{
+    background:#ffffff;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+}
+img{
+    width:100%;
+    border-radius:10px;
+}
+a{
+    text-decoration:none;
+    color:#d35400;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🍽 我的餐飲美食世界</h1>
+<p>進修四技餐飲管理系3甲91234128謝喬慧。</p>
+
+<div class="block">
+<h2>🍜 日式拉麵</h2>
+<img src="images/001.png" alt="餐飲圖片" width="600">
+<p>濃郁湯頭搭配彈牙麵條，是我最愛的日式美食。</p>
+<a href="food1.html">查看更多</a>
+</div>
+
+<div class="block">
+<h2>🍕 義大利披薩</h2>
+<img src="images/002.png" alt="餐飲圖片" width="600">
+<p>薄脆餅皮與起司完美融合，令人回味無窮。</p>
+<a href="food2.html">查看更多</a>
+</div>
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>義大利披薩</title>
+<style>
+body{
+    background-color:#fef5e7;
+}
+.box{
+    width:70%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+img{width:100%;}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>🍕 義大利披薩</h1>
+<img src="images/002.png" alt="餐飲圖片" width="600">
+<p>披薩起源於義大利，以番茄醬、起司與多樣配料聞名。</p>
+<a href="index.html">⬅ 回首頁</a>
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>台式滷肉飯</title>
+<style>
+body{
+    background:url("https://picsum.photos/1200/800?food") no-repeat center/cover;
+}
+.text{
+    background:rgba(255,255,255,0.85);
+    padding:30px;
+    margin:60px;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+<div class="text">
+<h1>🍚 台式滷肉飯</h1>
+<img src="images/003.png" alt="logo" width="600" height="400">
+<p>滷肉飯是台灣最具代表性的國民美食，香氣四溢。</p>
+<a href="index.html">⬅ 回首頁</a>
+</div>
+</body>
+</html>
+
+<div class="block">
+<h2>🍚 台式滷肉飯</h2>
+<img src="images/003.png" alt="logo" width="600" height="400">
+<p>最具代表性的台灣庶民美食。</p>
+<a href="food3.html">查看更多</a>
+</div>
+
+<div class="block">
+<h2>📘 學習心得</h2>
+<p>本學期餐飲與網頁設計學習心得分享。</p>
+<a href="learning.html">前往心得頁</a>
+</div>
+
+</div>
+</body>
+</html><!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>台式滷肉飯</title>
+<style>
+body{
+    background:url("https://picsum.photos/1200/800?food") no-repeat center/cover;
+}
+.text{
+    background:rgba(255,255,255,0.85);
+    padding:30px;
+    margin:60px;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+<div class="text">
+<h1>🍚 台式滷肉飯</h1>
+<img src="images/003.png" alt="logo" width="600" height="400">
+<p>滷肉飯是台灣最具代表性的國民美食，香氣四溢。</p>
+<a href="index.html">⬅ 回首頁</a>
+</div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>義大利披薩</title>
+<style>
+body{
+    background-color:#fef5e7;
+}
+.box{
+    width:70%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+}
+img{width:100%;}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>🍕 義大利披薩</h1>
+<img src="images/002.png" alt="餐飲圖片" width="600">
+<p>披薩起源於義大利，以番茄醬、起司與多樣配料聞名。</p>
+<a href="index.html">⬅ 回首頁</a>
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>日式拉麵</title>
+<style>
+body{
+    background:url("https://picsum.photos/1200/800?japan") no-repeat center/cover;
+    color:white;
+}
+.content{
+    background:rgba(0,0,0,0.6);
+    padding:30px;
+    margin:50px;
+    border-radius:10px;
+}
+img{width:100%;}
+a{color:#ffd700;}
+</style>
+</head>
+<body>
+<div class="content">
+<h1>🍜 日式拉麵</h1>
+<img src="images/001.png" alt="餐飲圖片" width="600">
+<p>拉麵源自日本，湯頭以豚骨、醬油或味噌為主，風味濃郁。</p>
+<a href="index.html">⬅ 回首頁</a>
+</div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>學習心得</title>
+<style>
+body{
+    background-color:#e8f8f5;
+}
+.box{
+    width:70%;
+    margin:auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>📘 學習心得</h1>
+<p>
+透過本次餐飲美食網站製作，我學會了基本 HTML 架構、
+超連結設定、圖片與背景設計技巧。
+</p>
+<p>
+同時結合 AI 工具生成圖片素材，使網頁內容更豐富，
+也提升了我對網頁設計的興趣與成就感。
+</p>
+<a href="index.html">⬅ 回首頁</a>
+</div>
+</body>
+</html>
